@@ -1,0 +1,5 @@
+scikit-fuzzy
+scipy
+numpy
+packaging
+networkx
